@@ -1,0 +1,6 @@
+
+services:
+  app:
+    image: hianthony218/dms-consul-zombie:1.0.3
+
+

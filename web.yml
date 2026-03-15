@@ -1,0 +1,13 @@
+name: sadm
+services:
+  nginx-sadm:
+    image: fayyazabdulla/sadm-admin-dashboard:v0.000060development_abc
+    platform: linux/amd64
+    ports:
+      - 5000:80
+
+  nginx-rp:
+    image: zrowin/siis-ex-app-web:v1.00015d
+    ports:
+      - 5200:80 
+      - 8443:443
